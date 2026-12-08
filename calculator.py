@@ -70,7 +70,7 @@ def division_cliked():
         result_label.config(text=f"{result}") 
 
     except ZeroDivisionError:
-        result_label.config(text="Nie można dzielić przez 0")
+        result_label.config(text="Division by 0 is not allowed!")
 
 window = tk.Tk()
 window.title("Calculator")
@@ -93,7 +93,7 @@ add_button = tk.Button(window, text="+", command=add_clicked,width=10, font=font
 sub_button = tk.Button(window, text="-", command=subtract_clicked,width=10, font=font_config, relief="flat", bg=button_bg, fg=font_color)
 multi_button = tk.Button(window, text="×", command=multiplication_cliked,width=10, font=font_config, relief="flat", bg=button_bg, fg=font_color)
 division_button = tk.Button(window, text="÷", command=division_cliked,width=10, font=font_config,relief="flat", bg=button_bg, fg=font_color)
-result_label = tk.Label(window,width=10, font=font_config, text="Wynik: ", relief="flat", bg=result_bg, fg=font_color)
+result_label = tk.Label(window,width=10, font=font_config, text="Result: ", relief="flat", bg=result_bg, fg=font_color)
 delete_button = tk.Button(window,text="C", command=clear_clicked,width=10, font=font_config, relief="flat", bg=button_bg, fg=font_color)
 
 for i in range(4):
